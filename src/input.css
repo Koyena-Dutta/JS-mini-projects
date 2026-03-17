@@ -1,0 +1,25 @@
+@import "tailwindcss";
+
+
+@layer components {
+  .card {
+    @apply relative h-100 w-30 cursor-pointer overflow-hidden rounded-2xl
+           transition-all duration-500 ease-in-out;
+  }
+
+  .card img {
+    @apply h-full w-full object-cover;
+  }
+
+  .card p {
+    @apply absolute bottom-6 left-6 text-white text-lg font-semibold opacity-0;
+  }
+
+  .card.active {
+    @apply w-90 rounded-2xl;
+  }
+
+  .card.active p {
+    @apply opacity-100;
+  }
+}

@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Navigation</title>
+    <link href="../src/output.css" rel="stylesheet">
+</head>
+<body class="bg-blue-200 min-h-screen flex items-center justify-center">
+    <nav class= "bg-white rounded-2xl w-100 flex justify-center items-center active">
+        <ul id ="navbar" class="flex justify-center items-center gap-5 py-8 ">
+            <li>
+                <a href="" class="text-gray-700 font-medium hover:text-blue-600 transition">Home</a>
+            </li>
+            <li>
+                <a href="" class="text-gray-700 font-medium hover:text-blue-600 transition">Works</a>
+            </li>
+            <li>
+                <a href="" class="text-gray-700 font-medium hover:text-blue-600 transition">About</a>
+            </li>
+            <li>
+                <a href="" class="text-gray-700 font-medium hover:text-green-600 transition">Contacts</a>
+            </li>
+        </ul>
+
+        <button id="toggleBtn" class="px-6 gap-1">
+        <!-- Hamburger -->
+        <svg id="menuIcon"
+            width="28"
+            height="28"
+            viewBox="0 0 24 24"
+            class="hidden"
+            fill="none"
+            stroke="black"
+            stroke-width="2"
+            stroke-linecap="round"
+            stroke-linejoin="round">
+            <line x1="3" y1="6" x2="21" y2="6"/>
+            <line x1="3" y1="12" x2="21" y2="12"/>
+            <line x1="3" y1="18" x2="21" y2="18"/>
+        </svg>
+
+        <!-- Close -->
+        <svg id="closeIcon"
+            width="28"
+            height="28"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="black"
+            stroke-width="2"
+            stroke-linecap="round">
+            <line x1="4" y1="4" x2="20" y2="20"/>
+            <line x1="20" y1="4" x2="4" y2="20"/>
+        </svg>
+        </button>
+
+
+    </nav>
+    <script src="script.js"></script>
+</body>
+
+</html>
